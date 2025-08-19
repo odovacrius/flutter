@@ -1,0 +1,17 @@
+{
+  "reorderItemToStart": "Un den Ufank réckelen",
+  "reorderItemToEnd": "Un de Schluss réckelen",
+  "reorderItemUp": "No uewe réckelen",
+  "reorderItemDown": "No ënne réckelen",
+  "reorderItemLeft": "No lénks réckelen",
+  "reorderItemRight": "No riets réckelen",
+  "searchResultsFound": "Sichresultater fonnt",
+  "noResultsFound": "Keng Resultater fonnt",
+  "copyButtonLabel": "Kopéieren",
+  "cutButtonLabel": "Ausschneiden",
+  "lookUpButtonLabel": "Nosichen",
+  "searchWebButtonLabel": "Am Web sichen",
+  "shareButtonLabel": "Deelen",
+  "pasteButtonLabel": "Asetzen",
+  "selectAllButtonLabel": "Alles auswielen"
+}
